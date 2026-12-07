@@ -33,6 +33,10 @@ Built with **PHP** and **MySQL** by a team of six students at ISAMM, using **Scr
 - CV uploads restricted to **PDF** files
 - Role-based access: student and company areas are separated
 
+## 🧪 Testing
+
+Before delivery, the platform was tested by our whole class: classmates used it as real users to make sure every feature worked as expected, and their feedback helped us fix issues and improve the experience.
+
 ## 🛠️ Tech stack
 
 | Layer | Technologies |
